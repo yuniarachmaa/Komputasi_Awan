@@ -1,0 +1,22 @@
+[
+  {"produk": "Beras Premium 5kg", "satuan": "karung", "harga": 75000, "stok": 150, "terjual": 140, "pendapatan": 10500000},
+  {"produk": "Beras Medium 5kg", "satuan": "karung", "harga": 62000, "stok": 120, "terjual": 110, "pendapatan": 6820000},
+  {"produk": "Minyak Goreng 2L", "satuan": "botol", "harga": 32000, "stok": 200, "terjual": 185, "pendapatan": 5920000},
+  {"produk": "Minyak Goreng 1L", "satuan": "botol", "harga": 18000, "stok": 250, "terjual": 230, "pendapatan": 4140000},
+  {"produk": "Gula Pasir 1kg", "satuan": "bungkus", "harga": 16000, "stok": 300, "terjual": 290, "pendapatan": 4640000},
+  {"produk": "Gula Merah 1kg", "satuan": "bungkus", "harga": 22000, "stok": 180, "terjual": 165, "pendapatan": 3630000},
+  {"produk": "Tepung Terigu 1kg", "satuan": "bungkus", "harga": 14000, "stok": 250, "terjual": 230, "pendapatan": 3220000},
+  {"produk": "Tepung Beras 500g", "satuan": "bungkus", "harga": 9000, "stok": 200, "terjual": 180, "pendapatan": 1620000},
+  {"produk": "Garam Halus 500g", "satuan": "bungkus", "harga": 5000, "stok": 400, "terjual": 380, "pendapatan": 1900000},
+  {"produk": "Kecap Manis 600ml", "satuan": "botol", "harga": 18000, "stok": 150, "terjual": 135, "pendapatan": 2430000},
+  {"produk": "Kecap Asin 300ml", "satuan": "botol", "harga": 12000, "stok": 120, "terjual": 108, "pendapatan": 1296000},
+  {"produk": "Saus Sambal 340ml", "satuan": "botol", "harga": 15000, "stok": 160, "terjual": 145, "pendapatan": 2175000},
+  {"produk": "Mie Instan Goreng", "satuan": "bungkus", "harga": 3500, "stok": 500, "terjual": 480, "pendapatan": 1680000},
+  {"produk": "Mie Instan Kuah", "satuan": "bungkus", "harga": 3500, "stok": 500, "terjual": 460, "pendapatan": 1610000},
+  {"produk": "Susu UHT Full Cream 1L", "satuan": "kotak", "harga": 18000, "stok": 200, "terjual": 185, "pendapatan": 3330000},
+  {"produk": "Susu Kental Manis 385g", "satuan": "kaleng", "harga": 14000, "stok": 180, "terjual": 160, "pendapatan": 2240000},
+  {"produk": "Telur Ayam 1kg", "satuan": "kg", "harga": 28000, "stok": 100, "terjual": 95, "pendapatan": 2660000},
+  {"produk": "Mentega 200g", "satuan": "bungkus", "harga": 12000, "stok": 150, "terjual": 130, "pendapatan": 1560000},
+  {"produk": "Santan Kara 200ml", "satuan": "kotak", "harga": 8000, "stok": 220, "terjual": 200, "pendapatan": 1600000},
+  {"produk": "Kopi Bubuk 200g", "satuan": "bungkus", "harga": 25000, "stok": 130, "terjual": 115, "pendapatan": 2875000}
+]
