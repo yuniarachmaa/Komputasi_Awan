@@ -1,0 +1,6 @@
+{
+  "sumber_data": "Penduduk Miskin Provinsi Jawa Tengah",
+  "model": "ARIMA(1,1,1)",
+  "y_true": [4.10975, 3.83144, 3.7915, 3.70433],
+  "y_pred": [3.88852727, 3.71577058, 3.53417689, 3.35161169]
+}
